@@ -1,0 +1,1 @@
+# Pregatire partial sectiune git
